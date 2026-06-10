@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    font-family: 'Arial', sans-serif;
+    color: #fff;
+}
+
+.container {
+    text-align: center;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    font-size: 3.5em;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    letter-spacing: 4px;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 30px;
+    gap: 50px;
+}
+
+.score {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.label {
+    font-size: 1.2em;
+    font-weight: bold;
+    opacity: 0.8;
+}
+
+.score-value {
+    font-size: 3em;
+    font-weight: bold;
+    color: #4dd0e1;
+    text-shadow: 0 0 10px #4dd0e1;
+}
+
+.game-board {
+    margin: 30px 0;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(77, 208, 225, 0.3);
+}
+
+canvas {
+    display: block;
+    background: #000;
+    border: 2px solid #4dd0e1;
+}
+
+.controls {
+    margin-top: 30px;
+    font-size: 0.95em;
+    opacity: 0.9;
+}
+
+.controls p {
+    margin: 8px 0;
+}
+
+.controls strong {
+    color: #4dd0e1;
+    text-shadow: 0 0 5px #4dd0e1;
+}
+
+/* Responsive design */
+@media (max-width: 900px) {
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 2.5em;
+    }
+
+    .scoreboard {
+        gap: 30px;
+    }
+
+    .score-value {
+        font-size: 2em;
+    }
+}
